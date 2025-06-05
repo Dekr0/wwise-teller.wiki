@@ -4,7 +4,6 @@
 basic fundamental of Wwise.
 - It's useful if you're familiar with `wwiser` as well. This is because the current state of Wwise Teller 
 present a lot of the data in a 1 to 1 fashion from the information provided by `wwiser`.
-`wwiser`.
     - You can learn more about basic fundamental of Wwise in the follow links
         - [Explanation By wwiser](https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md)
         - [Wwise Fundamental](https://www.audiokinetic.com/fr/public-library/2024.1.5_8803/?source=WwiseFundamentalApproach&id=wwise_fundamentals)
