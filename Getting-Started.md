@@ -24,3 +24,5 @@ stored and managed by a game in different ways. Here are two examples:
     intermediate file format.
 - Wwise Teller comes with integrations that attempt to handle the process in 
 step 1 and step 3.
+- For detail information about Step 1 and Step 2, please read [Integrations](https://github.com/Dekr0/wwise-teller/wiki/Integrations) page.
+- For detail information about Step 2, please read [Modify Sound Bank]() page.
