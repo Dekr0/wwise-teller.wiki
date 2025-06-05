@@ -36,6 +36,25 @@ play integrate with Wwise Sound Engine.
 
 ### Helldivers 2
 
+- To extract a Wwise sound bank you want to work with, please refer to this 
+[Google Spreadsheet](https://docs.google.com/spreadsheets/d/1oQys_OI5DWou4GeRE3mW56j7BIi4M7KftBIPAl1ULFw/edit?gid=828891450#gid=828891450) 
+to locate the hash ID of the game archive which contains that Wwise sound bank.
+- Once you know the hash ID of the game archive, navigate to the "Integration" tab.
+
+![image](https://github.com/user-attachments/assets/545cbd59-6427-4461-98e6-3f73ac264354)
+
+- A save file dialog will appear. Use this save file dialog to navigate the game data 
+directory of Helldivers 2. (e.g. `D:\Program Files\Steam\steamapps\common\Helldivers 2\data`).
+- Once you're at the game data directory of Helldivers 2, look for file whose filename is the 
+hash ID of the game archive you just found, select / highlight that entry.
+    - Important! Make sure the file you select does not have an file extension of `.stream` or 
+    `gpu_resources`.
+
+![image](https://github.com/user-attachments/assets/46cfdacf-646c-41c0-892e-e7b40cda2c36)
+
+- Click on `Open`, and then use the same save file dialog to select the destination folder you 
+want to save all the Wwise sound banks.
+
 ### General Case: Games Powered By Unity
 
 - This section is worked in progress.
