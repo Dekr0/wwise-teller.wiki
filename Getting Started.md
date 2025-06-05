@@ -29,19 +29,18 @@ step 1 and step 3.
 
 ## Normal Users
 
-- If you're able to locate Wwise sound banks files (usually with a file 
-extension of `.bnk`) on your file system, you can jump to straight into `Modify 
-Sound Banks` section.
+- If you're able to locate Wwise sound banks files (usually with a file extension of `.bnk`) 
+on your file system, you can jump to straight into `Modify Sound Banks` section.
 - Otherwise, please pick one of the following sections based on how the game you 
 play integrate with Wwise Sound Engine.
 
-## Helldivers 2
+### Helldivers 2
 
-## General Case: Games Powered By Unity
+### General Case: Games Powered By Unity
 
 - This section is worked in progress.
 
-## General Case: Games Powered By Unreal Engine
+### General Case: Games Powered By Unreal Engine
 
 - Wwise sound banks are typically stored alongside with other Unreal game asset 
 in a file format called `.pak`.
