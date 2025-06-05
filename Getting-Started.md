@@ -36,6 +36,8 @@ play integrate with Wwise Sound Engine.
 
 ### Helldivers 2
 
+#### Extracting Wwise Sound Banks
+
 - To extract a Wwise sound bank you want to work with, please refer to this 
 [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1oQys_OI5DWou4GeRE3mW56j7BIi4M7KftBIPAl1ULFw/edit?gid=828891450#gid=828891450) 
 to locate the hash ID of the game archive which contains that Wwise sound bank.
@@ -54,6 +56,16 @@ hash ID of the game archive you just found, select / highlight that entry.
 
 - Click on `Open`, and then use the same save file dialog to select the destination folder you 
 want to save all the Wwise sound banks.
+
+#### Repacking Wwise Sound Banks
+
+- Go to the `Bank Explorer` window, and navigate to the `File` tab.
+- Go to "Integration", "Helldivers 2", and select the Wwise sound bank you want to repack (
+Repacking multiple sound banks into a single game archive is coming soon in future).
+
+![image](https://github.com/user-attachments/assets/5ee61239-85bc-43e7-bf24-e4c125b465c7)
+
+- Use the save file dialog to select the destination folder for the output game archive.
 
 ### General Case: Games Powered By Unity
 
