@@ -2,8 +2,8 @@
 
 - Before using Wwise Teller to modify the data of Wwise Sound Banks, make sure you're familiar with 
 basic fundamental of Wwise.
-- It's useful if you're familiar with `wwiser` as well at the current state of Wwise Teller because 
-a lot of the data and input fields are essentially 1 to 1 mapping from the information provided by 
+- It's useful if you're familiar with `wwiser` as well. This is because the current state of Wwise Teller 
+present a lot of the data in a 1 to 1 fashion from the information provided by `wwiser`.
 `wwiser`.
     - You can learn more about basic fundamental of Wwise in the follow links
         - [Explanation By wwiser](https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md)
