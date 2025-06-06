@@ -16,7 +16,7 @@ stored and managed by a game in different ways. Here are two examples:
     schema. In order to access / obtain Wwise sound banks in this type of file, 
     we need to first parse through this file following a defined schema, and then 
     obtain the locations of Wwise sound banks in this type of file. If a game is 
-    power by Unity or Unreal Engine, this is also the case as well.
+    powered by Unity or Unreal Engine, this is the case as well.
     2. Killing Floor 2 stores its Wwise sound banks directly in a specific 
     location inside of users file system / disk, and reads them directly off 
     the disk. Thus, Step 1 and Step 3 can be completely omitted because Wwise 
