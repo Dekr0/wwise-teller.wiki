@@ -48,7 +48,7 @@ Repacking multiple sound banks into a single game archive is coming soon in futu
 
 - Wwise sound banks are typically stored alongside with other Unreal game asset 
 in a file format called `.pak`.
-- Wwise Teller currenly does not comes with builtin integration to handle 
+- Wwise Teller currently does not comes with builtin integration to handle 
 extracting Wwise sound banks from `.pak` files and repacking them into `.pak` files.
 - Your best bet is to make use of other open source tools such as `repak` to 
 handle the unpacking and repacking process.
