@@ -52,7 +52,7 @@ in a file format called `.pak`.
 extracting Wwise sound banks from `.pak` files and repacking them into `.pak` files.
 - Your best bet is to make use of other open source tools such as `repak` to 
 handle the unpacking and repacking process.
-- Let's say you're using `repak`, your overflow workflow might looks like the 
+- Let's say you're using `repak`, your overall workflow might looks like the 
 following (untested):
     1. Use `repak` to locate the `.pak` file that contains the Wwise sound bank 
     you want to modifiy, and extract it and its related files (e.g., companion 
