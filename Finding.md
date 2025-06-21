@@ -34,7 +34,7 @@ of a structure called `BankSourceData`.
 ## Adding New Audio Data
 
 - This finding is proven in Helldivers 2.  
-- It's proven that one can adding new audio source by using the following steps:
+- It's proven that one can add new audio source by using the following steps:
     1. Generate a new 32 bits (unsigned) ID by hashing a GUID (128 bits) using 
     FNV30.
     2. Append the new audio data at the end of `DATA` chunk.
@@ -50,8 +50,8 @@ using 64 bytes.
 ## Adding New Hierarchy Object
 
 - This finding is proven in Helldivers 2.
-- It's proven that one can adding the following new hierarchy objects into 
-the `HIRC` chunk:
+- It's proven that one can add the following new hierarchy objects into the 
+`HIRC` chunk:
     - Sound
     - Random / Sequence Container
     - Action
